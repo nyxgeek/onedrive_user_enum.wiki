@@ -1,4 +1,4 @@
-Welcome to the onedrive_user_enum wiki!
+# Welcome to the onedrive_user_enum wiki!
 
 
 ## Intro
@@ -13,6 +13,10 @@ https://www.trustedsec.com/blog/onedrive-to-enum-them-all/
 1. Users must have a license to be enumerated
 2. Periods are translated to underscores ('.' -> '_'), and by default all underscores are converted back to periods. This may result in incorrectly showing john.smith instead of john_smith. When in doubt, verify email address format from public sources, or try both (```cat usernames_john.smith.txt | tr '.' '_' > usernames_john_smith.txt```)
 3. This will only enumerate the UPN, not any aliases etc.
+
+
+
+***
 
 
 ## Starting Wordlists
@@ -62,6 +66,8 @@ Generating j.smith
 And so on -- you can see that on my M1 macbook, it took 22 minutes just to make the jsmith wordlist. Grab a coffee or three and come back later. 
 
 
+
+***
 
 
 ## Examples
@@ -123,6 +129,8 @@ Going forward, we are going to a dedicated smithj wordlist.
 
 ... More to come ...
 
+
+***
 
 ## Troubleshooting - Why aren't I finding users?
 
